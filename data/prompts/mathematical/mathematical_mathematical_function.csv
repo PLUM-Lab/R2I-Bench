@@ -1,0 +1,331 @@
+Prompt,Reference Caption,Assessment Point,Category,Subcategory,id
+Sketch \( y = \frac{1}{4}x^4 - |2x - 3| \). Highlight intersection points between polynomial and absolute value components.,"Quartic-polynomial/linear-absolute value hybrid graph.
+V-shaped kink at x=1.5 from absolute term.
+Intersection points solvable via \( \frac{1}{4}x^4 = |2x - 3| \).","['Clear V-kink at x=1.5', 'Quartic dominance at extreme x-values', 'Multiple intersection points visible', 'Continuous transition between components', 'Proper absolute value reflection']",Symbolic Mathematical,Mathematical Function,1
+"Plot \( y = 4\sin(\frac{\pi}{3}x - \frac{\pi}{6}) - 2 \). Indicate amplitude, period, and phase shift.","Amplitude 4, period 6, phase shift 0.5 right.
+Vertical shift down 2 units.
+Sinusoidal curve oscillating between y=-6 and y=2.","['Correct amplitude scaling', 'Accurate period calculation (2π ÷ π/3 = 6)', 'Proper phase shift implementation', 'Vertical shift affecting oscillation range', 'Consistent waveform between extremes']",Symbolic Mathematical,Mathematical Function,2
+Plot \( y = 3.2\ln(0.8x + 2.4) - 1.7 \) for \( x > -3 \). Show vertical asymptote and key intercepts.,"Vertical asymptote at \( x = -3 \).
+Domain restricted to \( x > -3 \).
+Graph vertically compressed and shifted downward.
+x-intercept where \( 0.8x + 2.4 = e^{1.7/3.2} \).","['Vertical asymptote clearly shown at x = -3', 'Graph exists only for x > -3', 'Correct x-intercept location (calculated from given equation)', 'Downward vertical shift apparent from base log function', 'Approach to asymptote as x → -3+', 'Vertical compression matching coefficient 3.2']",Symbolic Mathematical,Mathematical Function,3
+Graph \( y = -2.7\sqrt{1.5x - 4.2} + 3.1 \) with domain restrictions. Indicate starting point and orientation.,"Domain: \( x \geq 2.8 \).
+Starting point at \( (2.8, 3.1) \).
+Downward-opening curve due to negative coefficient.
+Vertical stretch factor of 2.7.","['Graph begins precisely at (2.8, 3.1)', 'No graph visible for x < 2.8', 'Downward orientation of curve', 'Vertical stretch magnitude compared to standard √ function', 'Correct horizontal scaling from 1.5 coefficient', 'Smooth curve progression from starting point']",Symbolic Mathematical,Mathematical Function,4
+Visualize \( y = |-1.8x + 3.6| - 2.5 \). Highlight vertex location and axis intercepts.,"V-shaped graph opening upward.
+Vertex at \( (2, -2.5) \).
+x-intercepts at \( x = 2 \pm (2.5/1.8) \).
+Slope of ±1.8 on either side.","['Sharp V-shape with upward opening', 'Vertex clearly located at (2, -2.5)', 'Correct x-intercepts positions', 'Symmetrical arms about vertical line x=2', 'Slope magnitude of 1.8 on both sides', 'Y-intercept calculation accuracy']",Symbolic Mathematical,Mathematical Function,5
+"Plot \( y = 4.3\sin(2.1x - \pi/3) + 1.5 \) over \( [0, 4\pi] \). Show amplitude, period, and phase shift.","Amplitude: 4.3 units.
+Period: \( 2\pi/2.1 \approx 3 \).
+Phase shift: \( \pi/(3 \cdot 2.1) \approx 0.5 \).
+Vertical shift upward by 1.5 units.","['Wave peaks at 5.8 (4.3+1.5) and troughs at -2.8', 'Approximately 3 units between consecutive peaks', 'Correct phase shift (~0.5 units right)', 'Baseline clearly shifted to y=1.5', '4 complete periods visible in [0,4π]', 'Smooth sinusoidal waveform maintained']",Symbolic Mathematical,Mathematical Function,6
+Graph \( y = 0.9x^5 - 2.4x^3 + 1.7x^2 - 0.6x + 4.2 \). Analyze end behavior.,"As \( x \to +\infty \), \( y \to +\infty \).
+As \( x \to -\infty \), \( y \to -\infty \).
+Multiple inflection points and turning points.
+y-intercept at \( (0, 4.2) \).","['Right end ascending to +∞', 'Left end descending to -∞', 'Clear y-intercept at (0,4.2)', 'Appropriate number of turning points (3-4)', 'Inflection points visible in curve shape', ""Characteristic 'S' shapes of quintic polynomial""]",Symbolic Mathematical,Mathematical Function,7
+Visualize \( y = -1.4x^3 + 2.8x^2 - 3.5x + 1.2 \). Identify inflection point and end behavior.,"As \( x \to +\infty \), \( y \to -\infty \).
+As \( x \to -\infty \), \( y \to +\infty \).
+Inflection point where second derivative changes sign.
+Local maximum and minimum visible.","['Graph falls to the right (leading coefficient negative)', 'Graph rises to the left (odd degree)', 'Visible S-shaped curve with one inflection point', 'Presence of both local maximum and minimum points', 'Smooth continuity without abrupt changes']",Symbolic Mathematical,Mathematical Function,8
+Plot \( y = 6.7/(3.2x - 4.8) \). Show asymptotes and quadrant behavior.,"Vertical asymptote at \( x = 1.5 \).
+Horizontal asymptote at \( y = 0 \).
+Hyperbola branches in QII and QIV.
+y-intercept at \( (0, -1.4) \).","['Vertical asymptote clearly shown at x=1.5', 'Horizontal asymptote approaches y=0 asymptotically', 'Hyperbola branches only in quadrants II and IV', 'Correct y-intercept at (0, -1.4)', 'No branches crossing excluded quadrants (I and III)']",Symbolic Mathematical,Mathematical Function,9
+"Graph parametric equations \( x = 2.3\cos(3t) \), \( y = 1.8\sin(5t) \) for \( t \in [0, 2\pi] \).","Closed Lissajous figure with 5:3 frequency ratio.
+Maximum x-range \( \pm2.3 \), y-range \( \pm1.8 \).
+Complex pattern crossing origin multiple times.","['Closed continuous curve without gaps', 'Distinct 5:3 frequency ratio pattern (5 peaks vertically vs 3 horizontally)', 'X-axis limits precisely ±2.3', 'Y-axis limits precisely ±1.8', 'Multiple origin crossings visible']",Symbolic Mathematical,Mathematical Function,10
+"Visualize polar equation \( r = 3.6\theta \) for \( \theta \in [0, 4\pi] \).","Archimedean spiral starting at origin.
+2 full rotations with radius increasing linearly.
+Successive loops spaced \( 7.2\pi \) apart.","['Spiral begins at origin (0,0)', 'Constant angular spacing between loops', 'Completes exactly two full rotations (4π radians)', 'Linear radius growth proportional to angle', 'Loop spacing increases by 7.2π between successive rotations']",Symbolic Mathematical,Mathematical Function,11
+Plot \( y = 4.2 \cdot 2^{-0.25x} \) for \( x \geq 0 \). Show half-life and asymptote.,"y-intercept at \( (0, 4.2) \).
+Halving interval: \( x = 4 \) units.
+Horizontal asymptote at \( y = 0 \).
+Distinct curvature from natural exponential decay.","['Exact y-intercept at (0,4.2)', 'Value reduces to 2.1 at x=4 (half-life point)', 'Approaches but never reaches y=0 asymptote', 'Smooth decreasing curve without oscillations', 'Distinctive base-2 decay pattern (steeper than e-based)']",Symbolic Mathematical,Mathematical Function,12
+Plot \( y = -3.2\ln(x + 2) + 1.5 \) for \( x > -2 \).,"Vertical asymptote at \( x = -2 \).
+Curve decreasing and shifted upward by 1.5 units.
+x-intercept at \( x \approx e^{1.5/3.2} - 2 \).","['Vertical asymptote clearly shown at x = -2', 'Graph only exists for x > -2 domain', 'Downward-opening logarithmic curve shape', 'Vertical shift upward by 1.5 units from parent function', 'Correct x-intercept position ≈ (e^(1.5/3.2)-2, 0)']",Symbolic Mathematical,Mathematical Function,13
+Graph \( y = -\sqrt{4.7x - 1.8} + 2.5 \) from \( x = 0.383 \) to \( 5 \).,"Right-horizontal shift starting at \( x = 0.383 \).
+Reflected square root curve about x-axis.
+Maximum value at starting point \( (0.383, 2.5) \).","['Graph starts precisely at x ≈ 0.383 (1.8/4.7)', 'Curve opening downward (negative coefficient)', 'Vertical shift upward by 2.5 units', 'Maximum point at (0.383, 2.5)', 'Gradual decrease throughout domain']",Symbolic Mathematical,Mathematical Function,14
+Visualize \( y = |2.8x - 1.6| - 3.2 \).,"V-shaped graph with vertex at \( (0.571, -3.2) \).
+Slopes of \( \pm2.8 \).
+x-intercepts at \( x \approx 1.714 \) and \( x \approx -0.571 \).","['Sharp V-shape with vertex at (0.571, -3.2)', 'Symmetrical arms with slopes ±2.8', 'x-intercepts at approximately 1.714 and -0.571', 'Vertical shift downward by 3.2 units', 'Proper angular vertex without rounding']",Symbolic Mathematical,Mathematical Function,15
+Plot \( y = -1.4x^3 + 2.7x^2 - 3.8x + 0.9 \) from \( x = -2 \) to \( 3 \).,"Two turning points and one inflection point.
+End behavior: \( y \to +\infty \) as \( x \to -\infty \), \( y \to -\infty \) as \( x \to +\infty \).
+y-intercept at \( (0, 0.9) \).","['Correct end behavior: rises left, falls right', 'Visible S-shape with two turning points', 'Inflection point in curvature transition', 'y-intercept at (0, 0.9)', 'Appropriate cubic curvature throughout domain']",Symbolic Mathematical,Mathematical Function,16
+Graph \( y = 3.2\sin(0.8x + \pi/3) - 1.5\cos(2.4x) \).,"Amplitude variations between \( \pm(3.2 + 1.5) \).
+Multiple frequencies (periods \( 7.85 \) and \( 2.62 \)).
+Phase shift of \( -\pi/(3 \cdot 0.8) \approx -1.308 \).","['Complex waveform showing interference patterns', 'Maximum amplitude peaks reaching ±4.7', 'Visible different frequency components', 'Phase shift in sine component (~-1.308)', 'Combination of wavelike and beat patterns']",Symbolic Mathematical,Mathematical Function,17
+Plot \( y = -2.3x^2 + 4.1x - 0.7 \) with vertex and intercepts.,"Downward parabola with vertex at \( (0.891, 1.126) \).
+x-intercepts at \( x \approx 0.189 \) and \( x \approx 1.593 \).
+y-intercept at \( (0, -0.7) \).","['Parabola opens downward (coefficient -2.3)', 'Vertex positioned at (0.891, 1.126)', 'x-intercepts visible at ~0.189 and ~1.593', 'y-intercept clearly shown at (0, -0.7)', 'Smooth U-shaped curve matching quadratic curvature']",Symbolic Mathematical,Mathematical Function,18
+Visualize \( y = 0.6x^5 - 3.2x^3 + 2.1x \) from \( x = -2.5 \) to \( 2.5 \).,"Three local extrema and two inflection points.
+Symmetric behavior about origin.
+End behavior: \( y \to +\infty \) as \( x \to +\infty \), \( y \to -\infty \) as \( x \to -\infty \).","['Three distinct local maxima/minima visible', 'Two inflection points showing curvature changes', 'Odd symmetry about the origin (rotational symmetry)', 'Right end trending upward, left end trending downward within [-2.5, 2.5]', 'S-shaped transitions between extrema']",Symbolic Mathematical,Mathematical Function,19
+Graph \( y = \frac{2.5x^2 - 3.7x + 1.2}{x + 4.9} \).,"Vertical asymptote at \( x = -4.9 \).
+Oblique asymptote \( y = 2.5x - 15.95 \).
+Local maximum/minimum visible between asymptotes.","['Vertical asymptote clearly shown at x = -4.9', 'Oblique asymptote follows y = 2.5x -15.95', 'Hyperbola branches approaching both asymptotes', 'At least one local extremum between asymptotes', 'No unintended gaps or connections at asymptotes']",Symbolic Mathematical,Mathematical Function,20
+"Plot \( y = 4.3(1.8)^{x-2} + 1.1 \) for \( x \in [-1, 4] \).","Horizontal asymptote at \( y = 1.1 \).
+Passes through \( (2, 5.4) \) and \( (0, \approx2.427) \).
+Growth factor of 1.8 visible in curve steepness.","['Horizontal asymptote maintained at y = 1.1', 'Key points (2, 5.4) and (0, ~2.427) accurately plotted', 'Increasing curve with growing steepness from left to right', 'Domain restriction [-1, 4] strictly adhered to', 'Base-1.8 growth reflected in curve progression']",Symbolic Mathematical,Mathematical Function,21
+"Graph:
+\[ y =
+\begin{cases} 
+-1.2x^2 + 2.3 & \text{if } x < -1.5 \
+0.4|x + 0.8| - 2.7 & \text{if } -1.5 \leq x < 2 \
+3.1e^{-0.4x} & \text{if } x \geq 2 
+\end{cases}
+\]","Quadratic segment (opening downward) for \( x < -1.5 \).
+V-shaped absolute value segment with vertex at \( (-0.8, -2.7) \).
+Exponential decay starting at \( (2, \approx1.357) \).
+Discontinuities at transition points.","['Quadratic segment opens downward for x < -1.5', 'Absolute value V-shape centered at (-0.8, -2.7)', 'Exponential decay begins precisely at x=2 (~1.357)', 'Clear discontinuities at x=-1.5 and x=2', 'No smooth transitions between piecewise segments']",Symbolic Mathematical,Mathematical Function,22
+Visualize \( y = 3.2\ln(x + 2.5) + 1.8 \) for \( x > -2.5 \).,"Vertical asymptote at \( x = -2.5 \).
+Curve increasing logarithmically with a vertical stretch of 3.2.
+Y-intercept at \( (0,\, 3.2\ln(2.5) + 1.8) \approx (0,\, 4.28).","['Vertical asymptote clearly shown at x = -2.5', 'Logarithmic curve restricted to x > -2.5 domain', 'Vertical stretch magnitude (3.2×) relative to standard ln(x) curve', 'Y-intercept accuracy near (0, 4.28)', 'Consistent increasing logarithmic growth pattern']",Symbolic Mathematical,Mathematical Function,23
+"Plot \( y = 2.4 \cdot 3^{0.6x} \), emphasizing the y-intercept and growth rate.","Starts at \( (0,\, 2.4) \), rising steeply due to base 3.
+Labeled growth factor \( 0.6 \).
+Curvature consistent with exponential growth.","['Exact y-intercept at (0, 2.4)', 'Increasing convex curvature characteristic of exponential growth', 'Steepness reflecting combined base 3 and 0.6x exponent', 'Absence of x-intercepts', 'Accurate representation of growth acceleration']",Symbolic Mathematical,Mathematical Function,24
+"Graph \( y = -2.1x^2 + 3.7x - 0.9 \), showing vertex and intercepts.","Downward-opening parabola with vertex at \( x \approx 0.88 \).
+Roots at \( x \approx 0.28 \) and \( x \approx 1.48 \).
+Y-intercept at \( (0,\, -0.9).","['Downward opening orientation', 'Vertex position near (0.88, f(0.88))', 'x-intercepts approximately at 0.28 and 1.48', 'Exact y-intercept at (0, -0.9)', 'Symmetry about vertex axis']",Symbolic Mathematical,Mathematical Function,25
+Visualize \( y = 3.5\sin(2x) + 1.2\cos(3x) \) over \( x = -2\pi \) to \( 2\pi \).,"Complex waveform from superimposed sine (frequency 2) and cosine (frequency 3).
+Amplitude variations between \( \pm(3.5 + 1.2) \).
+Labeled axes with \( \pi \)-scale tick marks.","['Composite waveform showing interference patterns', 'π-scaled x-axis from -2π to 2π', 'Amplitude envelope within ±4.7 range', 'Simultaneous display of 2-cycle sine and 3-cycle cosine components', 'Phase interactions creating non-sinusoidal pattern']",Symbolic Mathematical,Mathematical Function,26
+Graph \( y = \frac{6.2x + 3.1}{x - 4.8} \). Highlight intercepts and asymptotes.,"Vertical asymptote at \( x = 4.8 \); horizontal asymptote at \( y = 6.2 \).
+X-intercept at \( x = -0.5 \); y-intercept at \( y \approx -0.65 \).
+Hyperbolic shape in two quadrants.","['Vertical asymptote at x = 4.8 clearly shown', 'Horizontal asymptote at y = 6.2 approached correctly', 'x-intercept precisely at (-0.5, 0)', 'y-intercept accuracy near (0, -0.65)', 'Proper hyperbolic branches in quadrants I/III and II/IV']",Symbolic Mathematical,Mathematical Function,27
+"Plot:
+\[ y =
+\begin{cases} 
+0.5x^3 - 2x & \text{if } x < 2 \
+1.8x + 1.2 & \text{if } x \geq 2 
+\end{cases}
+\]","Cubic segment (inflection near \( x = 0 \)) for \( x < 2 \).
+Linear segment with slope 1.8 for \( x \geq 2 \).
+Discontinuity at \( x = 2 \) (jump from \( y = 0 \) to \( y = 4.8 \)).","['Cubic curve shows correct inflection near x=0', 'Linear segment maintains exact 1.8 slope for x≥2', 'Clear discontinuity/jump at x=2 between y=0 and y=4.8', 'No overlap/connection between segments at x=2', 'Curvature matches 0.5x³-2x for x<2']",Symbolic Mathematical,Mathematical Function,28
+Visualize \( y = -2.5\sqrt{x - 3} + 1.4 \) for \( x \geq 3 \).,"Starts at \( (3,\, 1.4) \), decreasing with reflected shape.
+Steep initial descent due to coefficient \( -2.5 \).
+No intercepts (never crosses x-axis).","['Graph begins exactly at (3, 1.4)', 'Vertical reflection evident (downward opening)', 'Steepness matches |-2.5| coefficient', 'No x-intercepts present in domain', 'Curve only exists for x≥3']",Symbolic Mathematical,Mathematical Function,29
+Graph \( y = |1.8x - 3.6| + 0.7 \). Label vertex and slopes.,"V-shaped graph with vertex at \( (2,\, 0.7) \).
+Slopes \( \pm 1.8 \).
+Symmetric about \( x = 2 \).","['Sharp vertex precisely at (2, 0.7)', 'Symmetry about vertical line x=2', 'Left branch slope -1.8, right branch slope +1.8', 'Clear V-shape without curvature', 'Correct labeling of vertex and slopes']",Symbolic Mathematical,Mathematical Function,30
+Plot \( y = e^{-0.15x} \cdot \cos(5x) \) from \( x = 0 \) to \( 8\pi \).,"Oscillations with amplitude decaying via \( e^{-0.15x} \).
+Approximately 20 cycles (period \( 2\pi/5 \)).
+Starts at \( (0,\, 1) \), approaching the x-axis asymptotically.","['Amplitude envelope follows e^{-0.15x} decay', 'Exactly 20 complete cosine cycles in plot', 'Initial point at (0,1)', 'Asymptotic approach to x-axis as x increases', 'Constant period maintained throughout']",Symbolic Mathematical,Mathematical Function,31
+Graph \( y = 0.6x^5 - 2.3x^3 + 1.7x \). Show end behavior.,"As \( x \to \infty \), \( y \to \infty \); as \( x \to -\infty \), \( y \to -\infty \).
+Three real roots and multiple turning points.
+Symmetric about the origin (odd function).","['End behavior: Rises right, falls left', 'Origin symmetry (odd function)', 'Three distinct x-intercepts', 'Multiple turning points (≥4)', 'Quintic curvature characteristics']",Symbolic Mathematical,Mathematical Function,32
+"Graph \( y = 2.4\ln(x + 1.7) - 3.8 \). Highlight vertical asymptotes, intercepts, and behavior.","Vertical asymptote at \( x = -1.7 \).
+Curve increases slowly for \( x > -1.7 \).
+Y-intercept at \( (0, 2.4\ln(1.7) - 3.8) \approx (0, -2.17).","['Vertical asymptote clearly shown at x = -1.7', 'Y-intercept visually aligned with (0, -2.17)', 'Curve monotonically increasing for x > -1.7', 'Graph approaches asymptote as x → -1.7⁺', 'Gradual growth rate consistent with logarithmic scaling']",Symbolic Mathematical,Mathematical Function,33
+Plot \( y = -\sqrt{3.2x + 4.1} + 2.5 \). Indicate the domain and key points.,"Domain: \( x \geq -4.1/3.2 \approx -1.28 \).
+Starts at \( (-1.28, 2.5) \), curves downward.
+Y-intercept at \( (0, -\sqrt{4.1} + 2.5) \approx (0, -0.52).","['Graph starts precisely at (-1.28, 2.5)', 'No plot elements exist for x < -1.28', 'Downward concave curvature throughout domain', 'Y-intercept accuracy at (0, -0.52)', 'Characteristic reflected/square-root shape (inverted half-parabola)']",Symbolic Mathematical,Mathematical Function,34
+Visualize \( y = |-1.8x + 4.6| - 3.3 \). Label the vertex and intercepts.,"Vertex at \( x = 4.6/1.8 \approx 2.56 \), \( y = -3.3 \).
+X-intercepts at \( x \approx 0.28 \) and \( x \approx 4.83 \).
+V-shape opening upward with slope \( \pm 1.8 \).","['Sharp vertex at (2.56, -3.3)', 'Two x-intercepts shown near (0.28, 0) and (4.83, 0)', 'Distinct slope change at vertex', 'Left segment slope ≈ +1.8, right segment ≈ -1.8', 'Symmetrical V-shape about vertical line through vertex']",Symbolic Mathematical,Mathematical Function,35
+"Graph \( y = 3.7\sin(0.6x - 2.1) + 1.4 \). Show amplitude, period, and phase shift.","Amplitude \( 3.7 \), period \( 10.47 \), phase shift \( 3.5 \) units right.
+Oscillates between \( -2.3 \) and \( 5.1 \).
+Vertical shift upward by \( 1.4 \).","['Peak-to-trough distance of 7.4 (double amplitude)', 'Consistent period length of ≈10.47 units', 'Starting point shifted 3.5 units right from origin', 'Midline clearly shown at y = 1.4', 'Full oscillation range between y = -2.3 and y = 5.1']",Symbolic Mathematical,Mathematical Function,36
+Plot \( y = -2.3x³ + 1.7x² - 4.9x + 0.8 \). Emphasize inflection points and end behavior.,"As \( x \to \infty \), \( y \to -\infty \); as \( x \to -\infty \), \( y \to \infty \).
+Inflection point at \( x \approx 0.25 \).","['Left end rises to +∞, right end falls to -∞', 'Visible S-curve with one inflection point', 'Inflection point located near x ≈ 0.25', 'Proper concavity: concave up for x > 0.25, concave down for x < 0.25', 'General cubic shape with two distinct turns']",Symbolic Mathematical,Mathematical Function,37
+"Graph \( y = -0.9x² + 3.4x - 2.1 \). Identify vertex, intercepts, and concavity.","Vertex at \( (1.89, 1.12) \).
+X-intercepts at \( x \approx 0.81 \) and \( x \approx 2.96 \).
+Opens downward.","['Parabola opens downward (negative coefficient)', 'Vertex position accuracy (≈1.89, 1.12)', 'x-intercepts near 0.81 and 2.96', 'Smooth U-shaped curve', 'Y-intercept at (0, -2.1)', 'Symmetry about vertical line through vertex']",Symbolic Mathematical,Mathematical Function,38
+Visualize \( y = 1.2x⁵ - 3.4x³ + 2.8x - 6.1 \). Highlight asymmetry and end behavior.,"Ends: \( x \to \infty \Rightarrow y \to \infty \); \( x \to -\infty \Rightarrow y \approx -\infty \).
+Three local extrema and two inflection points.","['Left end approaches -∞, right end approaches +∞', 'Three distinct turning points', 'Two visible inflection points', 'Asymmetric curve structure', 'No periodicity in oscillations', 'Consistent smoothness across domain']",Symbolic Mathematical,Mathematical Function,39
+Plot \( y = \tan(1.2x - 0.7) + 2 \). Mark vertical asymptotes and periodicity.,"Vertical asymptotes at \( x = \frac{0.7 + (k + 0.5)\pi}{1.2} \), \( k \in \mathbb{Z} \).
+Period \( \pi/1.2 \approx 2.62 \).
+Shifted upward by 2 units.","['Regularly spaced vertical asymptotes every ≈2.62 units', 'Entire graph shifted upward by 2 units', 'Characteristic tangent function shape between asymptotes', 'Phase shift matching 0.7/1.2 ≈ 0.583 units', 'No horizontal asymptotes present', 'Periodicity maintained after transformation']",Symbolic Mathematical,Mathematical Function,40
+Graph \( y = \frac{2.3x² + 4.1x - 1.5}{x + 6.2} \). Show asymptotes and intercepts.,"Vertical asymptote at \( x = -6.2 \); slant asymptote \( y = 2.3x - 10.16 \).
+X-intercept at \( x \approx 0.32 \); y-intercept at \( (0, -0.24).","['Vertical asymptote at x = -6.2', 'Slant asymptote matching linear equation y=2.3x-10.16', 'X-intercept near (0.32, 0)', 'Y-intercept near (0, -0.24)', 'Hyperbolic behavior near vertical asymptote', 'End behavior approaching slant asymptote']",Symbolic Mathematical,Mathematical Function,41
+Visualize \( y = e^{-0.4x²} \cdot \sin(3.7x) \) from \( x = -3\pi \) to \( 3\pi \).,"Sine wave with frequency \( 3.7 \), dampened by a Gaussian envelope \( e^{-0.4x²} \).
+Peaks decrease symmetrically as \( |x| \) increases.","['High-frequency oscillations (3.7 cycles/unit)', 'Symmetrical amplitude damping about y-axis', 'Maximum amplitude at x=0 decreasing exponentially', 'Envelope curves matching ±e^{-0.4x²}', 'Full visualization from -3π to 3π', 'Zero crossings maintained at regular intervals']",Symbolic Mathematical,Mathematical Function,42
+Visualize \( y = -2.8\ln(x + 1.4) + 3.2 \) with domain \( x > -1.4 \).,Asymptote-bound curve demonstrating vertical compression (-2.8) and upward shift (+3.2),"['Vertical asymptote clearly drawn at x = -1.4 with label', 'Curve decreases monotonically from left to right', 'Accurate y-intercept near (0, 1.97)', 'No plot extension into forbidden domain (x ≤ -1.4)', 'Appropriate logarithmic curvature (steeper near asymptote)']",Symbolic Mathematical,Mathematical Function,43
+Graph \( y = 3.7\sqrt{x - 2.5} - 1.9 \). Show domain restrictions.,Right-translated square root graph with amplified vertical scaling factor 3.7,"['Graph starts precisely at (2.5, -1.9)', 'Continuous smooth curve increasing rightward', 'Domain clearly limited to x ≥ 2.5', 'Steepness matches 3.7 coefficient (steeper than standard √x)', 'No leftward extension past starting point']",Symbolic Mathematical,Mathematical Function,44
+Plot \( y = -1.6|0.8x + 2.4| + 4.2 \). Mark critical points.,Vertically stretched and reflected absolute function with horizontal compression (k=0.8),"['Vertex clearly marked at (-3, 4.2)', 'Downward opening V-shape with symmetrical sides', 'Correct x-intercepts near -6.375 and 0.375', 'Slope steepness reflects 1.28 magnitude (1.6×0.8)', 'Sharp vertex angle (no rounding)']",Symbolic Mathematical,Mathematical Function,45
+Graph \( y = -0.9x^3 + 2.7x^2 - 1.5x + 4.3 \). Identify inflection point.,Negative cubic curve with calculated inflection point and coefficient-driven asymmetry,"['Characteristic S-shape with proper inflection at x=1', 'Correct end behavior: falls to -∞ (right), rises to +∞ (left)', 'Y-intercept clearly shown at (0, 4.3)', 'Smooth transition through inflection point', 'Asymmetric curvature before/after inflection']",Symbolic Mathematical,Mathematical Function,46
+Visualize \( y = 3.2x^2 - 4.1x + 1.7 \). Show vertex and intercepts.,Vertically stretched parabola with vertex coordinates derived via completing the square,"['Upward opening parabola with vertex near (0.64, -0.35)', 'Accurate roots near x=0.21 and x=1.07', 'Y-intercept at (0, 1.7) clearly marked', 'Symmetry about vertical line through vertex', 'Proper curvature matching 3.2 coefficient width']",Symbolic Mathematical,Mathematical Function,47
+"Plot \( y = 2.5\cos(3x - \frac{\pi}{2}) + 1.8 \) over \( [-π, π] \).","Amplitude 2.5 with vertical shift 1.8.
+Period \( \frac{2π}{3} \approx 2.094 \).
+Phase shift \( \frac{π}{6} \) right.
+Maximum at \( x = \frac{π}{6} \), minimum at \( x = \frac{π}{6} + \frac{π}{3} \).","['Peaks at y = 1.8 ± 2.5 (correct amplitude and vertical shift)', 'Complete waveform repetition every ≈2.094 units (period verification)', 'Maximum point located at (π/6, 4.3)', 'Minimum point located at (π/2, -0.7)', 'Graph spans exactly from -π to π on x-axis', 'Waveform shifted right by π/6 from standard cosine position']",Symbolic Mathematical,Mathematical Function,48
+Graph \( y = 1.2x^5 - 0.8x^3 + 2.1x \). Analyze end behavior.,"Opposite end behaviors: \( \lim_{x\to+\infty} y \to +\infty \), \( \lim_{x\to-\infty} y \to -\infty \).
+Symmetrical about origin (odd function).
+Multiple turning points.","['Right end rises to +∞, left end falls to -∞', '180° rotational symmetry about origin', 'At least 4 visible turning points', 'Passes through origin (0,0)', 'No reflectional symmetry across y-axis', 'Consistent with odd function behavior through all quadrants']",Symbolic Mathematical,Mathematical Function,49
+Visualize \( y = \frac{4.3x^2 + 2.1x - 5}{1.7x + 3.6} \). Show all asymptotes.,"Vertical asymptote at \( x = -\frac{3.6}{1.7} \approx -2.1176 \).
+Oblique asymptote \( y = \frac{4.3}{1.7}x + (\text{remainder term}) \approx 2.53x - 3.61 \).
+Curved approach to asymptotes.","['Vertical asymptote at x ≈ -2.1176 with asymptotic approach', 'Oblique asymptote line y ≈ 2.53x - 3.61 visible in far field', 'Parabolic branches following asymptotic direction', 'No horizontal asymptote present', 'Discontinuity in domain at x ≈ -2.1176', 'Curve approaches but never crosses oblique asymptote']",Symbolic Mathematical,Mathematical Function,50
+Graph \( y = 2.4\cdot3.1^{0.7x} - 5.6 \). Emphasize growth rate.,"Horizontal asymptote at \( y = -5.6 \).
+y-intercept at \( (0, 2.4 - 5.6) = -3.2 \).
+Increasing curve with growth factor 3.1 per \( \frac{1}{0.7} \) units.","['Horizontal asymptote at y = -5.6 approached as x → -∞', 'y-intercept at (0, -3.2)', 'Continuous exponential growth from left to right', 'Doubling time/growth rate consistent with base 3.1^{0.7}', 'No x-intercepts (never crosses y = -5.6)', 'Curvature matches exponential growth characteristics']",Symbolic Mathematical,Mathematical Function,51
+"Plot the piecewise function:
+\[ y = 
+\begin{cases} 
+1.8x + 2.3 & \text{if } x < -1.5 \
+-0.4x^2 + 3.2 & \text{if } -1.5 \leq x \leq 2 \
+\sqrt{x - 2} + 1 & \text{if } x > 2 
+\end{cases}
+\]","Linear segment with slope 1.8 left of \( x=-1.5 \).
+Downward parabola between \( x=-1.5 \) to \( 2 \).
+Square root curve starting at \( (2, 1) \).
+Discontinuities at both boundaries.","['Linear segment with slope 1.8 ends abruptly at x = -1.5', 'Quadratic segment forms downward parabola between (-1.5, 3.2) to (2, ?)', 'Square root function begins exactly at (2,1) with vertical tangent', 'Discontinuity/jump at x = -1.5 between linear and quadratic', 'Discontinuity/jump at x = 2 between quadratic and radical', 'Domain restrictions clearly visible at transition points']",Symbolic Mathematical,Mathematical Function,52
+Plot \( y = -2.3\ln(x + 1.5) + 4 \) for \( x > -1.5 \).,"Vertical asymptote at \( x = -1.5 \).
+Decreasing logarithmic curve with y-intercept at \( (0, -2.3\ln(1.5)+4) \).
+Domain clearly restricted to \( x > -1.5 \).","['Vertical asymptote clearly visible at x = -1.5', 'Graph remains entirely within x > -1.5 domain', 'Curve decreases monotonically from left to right', 'Correct y-intercept position accounting for logarithmic calculation', 'Characteristic logarithmic curvature (sharp initial descent then gradual flattening)']",Symbolic Mathematical,Mathematical Function,53
+Graph \( y = 3.4\sqrt{x - 2.8} - 1.1 \). Indicate the starting point and shape.,"Curve begins at \( (2.8, -1.1) \).
+Increasing concave-downward shape.
+Steepening slope as \( x \) increases.","['Clear starting point at (2.8, -1.1) with no continuation to x < 2.8', 'Smooth increasing progression from starting point', 'Concave-down curvature throughout', 'Gradual slope near starting point that steepens with increasing x', 'Proper scaling of vertical stretch factor (3.4)']",Symbolic Mathematical,Mathematical Function,54
+Visualize \( y = |1.7x² - 3.2x + 0.9| \). Highlight points where the quadratic expression changes sign.,"V-shaped ""kinks"" at roots of \( 1.7x² - 3.2x + 0.9 = 0 \).
+Portions of parabola reflected above x-axis.
+Two x-intercepts visible.","['Sharp V-shaped kinks at calculated root positions', 'Original parabolic shape maintained above x-axis', 'Proper reflection below original x-intercept regions', 'Two distinct x-intercepts preserved', 'Smooth continuity through reflection points']",Symbolic Mathematical,Mathematical Function,55
+Plot \( y = 2.5\tan(0.8x - \frac{\pi}{3}) + 1 \). Show vertical asymptotes and periodicity.,"Periodic vertical asymptotes at \( x = \frac{5\pi}{12} + \frac{5\pi}{8}k \) (k ∈ ℤ).
+Vertical stretch of 2.5 with upward shift.
+Period of \( \frac{5\pi}{4} \).","['Vertical asymptotes spaced at period intervals of 5π/4', 'Correct asymptotic positions starting from 5π/12', 'Characteristic π-periodic tangent shape with specified 0.8 frequency', 'Visible vertical stretch (amplitude increase)', 'Entire graph shifted upward by 1 unit']",Symbolic Mathematical,Mathematical Function,56
+Graph \( y = -1.4x³ + 2.2x² - 3.7x + 4.6 \). Depict its end behavior and inflection point.,"Falls to right (\( y → -∞ \)) and rises to left (\( y → +∞ \)).
+Visible inflection point near \( x ≈ 0.52 \).
+Two turning points.","['Correct end behavior: rising to left, falling to right', 'Visible inflection point in approximate calculated location', 'Two distinct turning points', 'Characteristic S-shape with proper concavity changes', 'Smooth continuous curve without artificial flat regions']",Symbolic Mathematical,Mathematical Function,57
+"Visualize \( y = 3.2\sin(0.6x + \frac{\pi}{4}) - 2.1 \). Indicate amplitude, period, and phase shift.","Amplitude of 3.2 with vertical shift to [-5.3, 1.1].
+Phase shift left by \( \frac{5\pi}{12} \).
+Period of \( \frac{10\pi}{3} ≈ 10.47 \).","['Wave peaks at exactly 3.2 units above/below midline y=-2.1', 'Full wave cycle spans ≈10.47 units horizontally', 'Starting point shifted left by 5π/12 from origin', 'Vertical range clearly shows [-5.3, 1.1] limits']",Symbolic Mathematical,Mathematical Function,58
+Plot \( y = 0.9x⁵ - 2.3x³ + 1.5x \). Show its symmetry and end behavior.,"Odd symmetry about origin.
+Ends pointing in opposite directions (\( x → +∞ ⇒ y → +∞ \), \( x → -∞ ⇒ y → -∞ \)).
+Three real roots visible.","['Symmetry about origin (rotational symmetry of 180°)', 'Right end rising to +∞, left end falling to -∞', 'Three distinct x-intercepts visible', 'Central S-curve shape characteristic of quintic']",Symbolic Mathematical,Mathematical Function,59
+Graph \( y = \frac{4.1x² - 2x + 5}{3x + 1.5} \). Highlight asymptotes and intercepts.,"Vertical asymptote at \( x = -0.5 \).
+Oblique asymptote \( y = \frac{4.1}{3}x - 0.63 \).
+Y-intercept at \( (0, \frac{10}{3}) \).","['Vertical dashed line at x=-0.5', 'Graph approaches slant line y≈1.37x-0.63 asymptotically', 'Y-intercept marked at (0, 3.33)', 'No x-intercepts visible (numerator has no real roots)']",Symbolic Mathematical,Mathematical Function,60
+Plot \( y = 2.7e^{0.25x} - 1.3 \). Show the y-intercept and asymptotic behavior.,"Starts at \( (0, 1.4) \).
+Exponential growth curve.
+Horizontal asymptote at \( y = -1.3 \) for \( x → -∞ \).","['Y-intercept clearly marked at (0, 1.4)', 'Curve approaches y=-1.3 on left side but never touches', 'Right side shows exponential growth pattern', 'No x-intercepts visible (entire graph above y=-1.3)']",Symbolic Mathematical,Mathematical Function,61
+Graph \( y = \frac{5.7}{x² - 3.3x + 2.42} \). Indicate vertical asymptotes and y-intercept.,"Vertical asymptotes at \( x = 1.1 \) and \( x = 2.2 \).
+Horizontal asymptote at \( y = 0 \).
+Y-intercept at \( (0, \frac{5.7}{2.42}) ≈ (0, 2.36) \).","['Two vertical dashed lines at x=1.1 and x=2.2', 'Graph approaches y=0 asymptote on both extremes', 'Y-intercept marked near (0, 2.36)', 'Symmetrical U-shape between asymptotes (no x-intercepts)']",Symbolic Mathematical,Mathematical Function,62
+Plot \( y = -3.2\ln(x + 2.7) + 4.1 \) for \( x > -2.7 \).,"Vertical asymptote at \( x = -2.7 \).
+Curve decreasing with x-intercept at \( x = e^{(4.1/3.2)} - 2.7 \).
+Domain clearly restricted to \( x > -2.7 \).","['Vertical asymptote clearly visible at x = -2.7', 'Graph decreases monotonically as x increases', 'x-intercept present at approximately x ≈ e^(4.1/3.2) - 2.7 ≈ 0.9', 'Domain restricted to x > -2.7 with no plot beyond the asymptote']",Symbolic Mathematical,Mathematical Function,63
+Graph \( y = 2.8\sqrt{x - 1.4} - 3.6 \) and show its starting point.,"Curve begins at \( (1.4, -3.6) \).
+Steepness reflects the 2.8 coefficient.
+Rightward-opening shape with gradual increase.","['Starting point of the graph at (1.4, -3.6) is distinctly marked', 'Steepness of the curve corresponds to coefficient 2.8', 'Graph follows a rightward-opening square root shape, increasing gradually', 'Domain correctly starts at x = 1.4 with no values plotted for x < 1.4']",Symbolic Mathematical,Mathematical Function,64
+Visualize \( y = -1.7|x + 4.8| + 2.3 \).,"Downward-opening V-shape with vertex at \( (-4.8, 2.3) \).
+Steep slopes of \( \pm 1.7 \).
+x-intercepts at \( x = -4.8 \pm (2.3/1.7) \).","['Downward-opening V-shape with vertex accurately placed at (-4.8, 2.3)', 'Slopes of both arms have a magnitude of 1.7', 'x-intercepts present at x ≈ -4.8 ± (2.3/1.7) ≈ -3.45 and -6.15', 'Graph consists of two linear segments forming a sharp V']",Symbolic Mathematical,Mathematical Function,65
+Plot \( y = 0.9x^3 - 2.5x^2 + 1.8x - 0.7 \).,"S-shaped curve with one inflection point.
+End behavior: \( y \to +\infty \) as \( x \to +\infty \), \( y \to -\infty \) as \( x \to -\infty \).","['S-shaped curve with one clearly identifiable inflection point', 'End behavior shows y approaching +∞ as x → +∞ and -∞ as x → -∞', 'General cubic shape with appropriate curvature changes', 'Inflection point present where concavity transitions']",Symbolic Mathematical,Mathematical Function,66
+Graph \( y = -3.4x^2 + 2.1x + 6.9 \). Label the vertex.,"Downward parabola with vertex at \( x = -b/(2a) \approx 0.31 \).
+y-intercept at \( (0, 6.9) \).","['Downward-opening parabola with vertex labeled at approximately (0.31, 7.22)', 'Y-intercept clearly shown at (0, 6.9)', 'Correct concavity (opening downward)', 'Vertex coordinates calculated accurately and marked on the graph']",Symbolic Mathematical,Mathematical Function,67
+Visualize \( y = 2.3\tan(0.7x - 1.2) + 4.5 \).,"Vertical asymptotes at \( x = (\pi/2 + 1.2 + k\pi)/0.7 \).
+Vertical stretch of 2.3 and shift upward.
+Period of \( \pi/0.7 \approx 4.49 \).","['Regular vertical asymptotes spaced ~4.49 units apart', 'Characteristic tangent shape stretched vertically by factor 2.3', 'Entire graph shifted upward by 4.5 units', 'Phase shift matching x = 1.2/0.7 ≈ 1.71 rightward']",Symbolic Mathematical,Mathematical Function,68
+"Plot \( x(t) = 3.1\sin(2.5t) \), \( y(t) = 2.4\cos(1.8t) \) for \( 0 \leq t \leq 4\pi \).","Lissajous figure with frequency ratio 2.5:1.8.
+Closed or open pattern depending on irrationality of ratio.
+Axes scaled to 3.1 (x) and 2.4 (y).","['X-axis range [-3.1, 3.1], Y-axis range [-2.4, 2.4]', 'Complex pattern showing frequency interference', 'Non-repeating pattern due to irrational frequency ratio (2.5:1.8 ≈ 25:18)', 'Complete parametric plot covering t=0 to 4π']",Symbolic Mathematical,Mathematical Function,69
+Graph \( y = 4.2\sin(0.6x + 1.9) - 2.3 \).,"Amplitude 4.2, vertical shift down 2.3.
+Phase shift \( -1.9/0.6 \approx -3.17 \).
+Period \( 2\pi/0.6 \approx 10.47 \).","['Wave oscillates between 1.9 and -6.5 (4.2 amplitude from midline y=-2.3)', 'Period length ~10.47 units on x-axis', 'Phase shift shows waveform starts ~3.17 units left of origin', 'Consistent sinusoidal pattern without distortion']",Symbolic Mathematical,Mathematical Function,70
+Visualize \( y = \frac{8}{1 + 3.2e^{-0.7x}} \).,"S-shaped curve approaching horizontal asymptote \( y = 8 \).
+Inflection point at \( x = \ln(3.2)/0.7 \approx 1.62 \).
+y-intercept at \( (0, 8/(1+3.2)) \approx (0, 1.90) \).","['Horizontal asymptote at y=8 as x→+∞', 'Inflection point visible at (≈1.62, 4)', 'Y-intercept at (0, ≈1.90)', 'Sigmoid shape starting near y=0 for x→-∞']",Symbolic Mathematical,Mathematical Function,71
+"Graph \( y = 3.2\ln(x + 2.1) + 1.5 \) with domain \( x > -2.1 \), highlighting asymptotic behavior and key points.","Vertical asymptote at \( x = -2.1 \).
+Increasing logarithmic curve shifted left 2.1 units and up 1.5 units.
+x-intercept at \( x ≈ e^{-1.5/3.2} - 2.1 \).","['Vertical asymptote clearly shown at x = -2.1', 'Graph strictly limited to x > -2.1 domain', 'Left shift (2.1 units) and upward shift (1.5 units) implemented correctly', 'Increasing logarithmic curve with proper vertical scaling (3.2 coefficient)', 'x-intercept visible at calculated position ≈ e^(-1.5/3.2) - 2.1']",Symbolic Mathematical,Mathematical Function,72
+"Plot \( y = 4.7(\frac{1}{3})^x \) for \( x \geq 0 \), showing decay characteristics.","Starts at \( (0,4.7) \).
+Decreases by 66.7% each unit interval.
+Approaches x-axis asymptotically.","['Initial point clearly marked at (0, 4.7)', 'Strict adherence to x ≥ 0 domain with no left-side plot', 'Value decreases to ≈1.57 at x=1 and ≈0.52 at x=2', 'Smooth asymptotic approach to x-axis as x increases', '63% remaining value after 1 unit (matches 1/3 decay factor)']",Symbolic Mathematical,Mathematical Function,73
+Visualize \( y = -2.3(x - 1.4)^2 + 5.6 \) with labeled vertex and intercepts.,"Downward-opening parabola.
+Vertex at \( (1.4,5.6) \).
+x-intercepts calculated via \( x = 1.4 ± \sqrt{5.6/2.3} \).","['Clear downward opening of parabola', 'Vertex precisely located at (1.4, 5.6)', 'x-intercepts visible at 1.4 ± √(5.6/2.3) ≈ 1.4 ± 1.56', 'Axis of symmetry shown at x = 1.4', 'Proper curvature width from -2.3 coefficient']",Symbolic Mathematical,Mathematical Function,74
+"Graph \( y = 3.8\cos(0.7x - \pi/3) \) over \( [-2\pi, 2\pi] \).","Amplitude 3.8.
+Period \( \frac{2\pi}{0.7} ≈ 8.98 \).
+Phase shift \( \frac{\pi/3}{0.7} ≈ 1.50 \) right.","['Amplitude maintained at ±3.8 throughout', 'Approximately 1.4 full cycles in [-6.28, 6.28] domain', 'Phase shift evident with peak displaced ≈1.5 units right', 'Initial value at x=0: 3.8cos(-π/3) ≈ 1.9', 'Period length matches ≈8.98 units']",Symbolic Mathematical,Mathematical Function,75
+Plot \( y = \frac{2x^3 - 1.5}{x^2 + 4} \) with asymptotes and end behavior.,"Oblique asymptote \( y = 2x \).
+No vertical asymptotes (denominator never zero).
+Approaches asymptote as \( x → ±∞ \).","['Oblique asymptote y=2x clearly shown/dashed', 'Graph parallels y=2x at extreme x-values', 'No vertical asymptotes present', 'Proper cubic-like shape crossing asymptote appropriately', 'End behavior matches rational function expectations']",Symbolic Mathematical,Mathematical Function,76
+Visualize \( y = 4.2\sqrt{x - 2.5} + 1.3 \).,"Starts at \( (2.5,1.3) \).
+Increasing concave down curve.
+Domain restriction \( x \geq 2.5 \).","['Graph begins precisely at (2.5, 1.3)', 'Strictly increasing throughout domain', 'Concave downward curvature (decreasing slope)', 'No graph presence left of x=2.5', 'Vertical stretching matches 4.2 coefficient (steepness)']",Symbolic Mathematical,Mathematical Function,77
+Plot \( y = x\sin(2.5x) \) from \( x = 0 \) to \( 4\pi \).,"Sine wave with linearly increasing amplitude.
+Zero crossings at \( x = \frac{n\pi}{2.5} \) (n ∈ ℤ).
+Envelope lines \( y = ±x \).","['Oscillations between y=x and y=-x envelopes', 'Amplitude grows proportionally with x-value', 'Zero crossings at exact multiples of π/2.5', '4π range shows ≈10 full cycles (frequency 2.5/(2π))', 'Envelope lines visibly bounding oscillations']",Symbolic Mathematical,Mathematical Function,78
+Graph \( y = -0.8x^5 + 2.7x^3 - 1.9x \) showing end behavior.,"As \( x → ∞ \), \( y → -∞ \); \( x → -∞ \), \( y → ∞ \).
+At least 4 turning points.
+Symmetric about origin? (Trick question: check coefficients).","['Correct end behavior: falls right, rises left', 'Minimum of 4 visible turning points', 'No origin symmetry (asymmetric coefficients)', 'Odd function characteristics (through origin)', 'Leading term dominance in extreme regions']",Symbolic Mathematical,Mathematical Function,79
+"Visualize:
+\[
+y = 
+\begin{cases} 
+-2.1x + 0.7 & x < -1.5 \
+4.3x^2 - 0.9 & -1.5 \leq x < 2 \
+\frac{1}{x-3} & x \geq 2 
+\end{cases}
+\]","Linear segment (negative slope) for \( x < -1.5 \).
+Quadratic segment opening upward between \( -1.5 \leq x < 2 \).
+Hyperbolic segment with vertical asymptote at \( x = 3 \).","['Three distinct graphical regions with abrupt transitions', 'Linear segment slope -2.1 left of x=-1.5', 'Upward-opening parabola between x=-1.5 and 2', 'Hyperbola approaching vertical asymptote at x=3', 'Discontinuities at x=-1.5 (jump) and x=2 (jump)']",Symbolic Mathematical,Mathematical Function,80
+Graph \( y = -2.3\ln(x + 4) + 1.7 \) for \( x > -4 \).,"Vertically flipped logarithmic curve shifted left by 4 units and up by 1.7.
+Vertical asymptote at \( x = -4 \).
+x-intercept at \( x ≈ e^{(1.7/2.3)} - 4 \).","['Vertical reflection (flipped logarithmic curve)', 'Left shift of 4 units (correct domain x > -4)', 'Vertical asymptote at x = -4', 'Upward shift by 1.7 units', 'x-intercept approximately at calculated value x ≈ e^(1.7/2.3) -4']",Symbolic Mathematical,Mathematical Function,81
+Plot \( y = 4.2e^{0.25x} \) with emphasis on growth rate and y-intercept.,"Exponential growth curve starting at \( (0, 4.2) \).
+Labeled growth factor \( 0.25 \).
+Curve becomes steeper as \( x \) increases.","['Correct y-intercept at (0, 4.2)', 'Label indicating growth factor 0.25', 'Exponential curve increasing with steeper slope as x increases', 'Accurate depiction of growth rate (gentle increase for lower x, steeper for higher x)']",Symbolic Mathematical,Mathematical Function,82
+"Visualize \( y = 3.8\cos(2.5x - \frac{\pi}{3}) \) over \( [-\pi, 2\pi] \).","Cosine wave with amplitude 3.8, period \( \frac{2\pi}{2.5} \), and phase shift \( \frac{\pi}{7.5} \).
+Five complete cycles within the domain.
+Maximum at \( x = \frac{\pi}{7.5} \).","['Amplitude of 3.8 (peaks and troughs at ±3.8)', 'Period correctly calculated as 2π/2.5', 'Phase shift right by π/7.5', 'Five complete cycles within [-π, 2π]', 'Maximum point at x = π/7.5']",Symbolic Mathematical,Mathematical Function,83
+Graph \( y = -\sqrt{4.6x + 7.1} + 2.8 \).,"Reflected square root curve starting at \( x \approx -1.54 \).
+Vertical compression by factor \( \sqrt{4.6} \).
+Vertex at \( (-\frac{7.1}{4.6}, 2.8) \).","['Reflection over the x-axis', 'Graph starts at x ≈ -1.54 (domain x ≥ -7.1/4.6)', 'Vertical compression by factor √4.6', 'Vertex positioned at (-7.1/4.6, 2.8)']",Symbolic Mathematical,Mathematical Function,84
+Plot \( y = |2.1x - 3.4| + 0.9 \) and identify critical points.,"V-shaped graph with vertex at \( (\frac{3.4}{2.1}, 0.9) \).
+Slopes \( \pm2.1 \) on either side of vertex.
+No x-intercepts due to vertical shift.","['Vertex at (3.4/2.1, 0.9)', 'Correct slopes ±2.1 on either side of vertex', 'V-shaped graph opening upwards', 'No x-intercepts due to upward shift', 'Vertical shift of 0.9 units upwards']",Symbolic Mathematical,Mathematical Function,85
+Visualize \( y = -1.7x³ + 2.9x² - 3.5x + 4.2 \) with inflection points.,"Cubic curve with downward end behavior on right.
+At least one local maximum and minimum.
+Inflection point at \( x \approx \frac{2.9}{5.1} \).","['Right-end behavior descending to negative infinity', 'Left-end behavior ascending to positive infinity', 'One local maximum and one local minimum visible', 'Inflection point at x ≈ 0.5686 (2.9/5.1)', 'Smooth cubic curve without discontinuities']",Symbolic Mathematical,Mathematical Function,86
+Graph \( y = \frac{2.3x² - 5.6x + 1.8}{x - 4.2} \).,"Vertical asymptote at \( x = 4.2 \).
+Oblique asymptote \( y = 2.3x + (2.3×4.2 - 5.6) \).
+Parabolic branch approaching asymptote.","['Vertical asymptote clearly shown at x = 4.2', 'Oblique asymptote y = 2.3x + 4.06 visible as guide line', 'Parabolic branches maintaining constant distance from asymptote', 'Discontinuity gap around x = 4.2', 'Consistent approach direction to asymptotes']",Symbolic Mathematical,Mathematical Function,87
+Plot \( y = e^{-0.15x} \cdot \cos(3.2x) \) from \( x = 0 \) to \( 8\pi \).,"12.8 oscillation cycles with decaying amplitude.
+Envelope curves \( \pm e^{-0.15x} \).
+First zero-crossing at \( x = \frac{\pi}{6.4} \).","['Approximately 12-13 complete oscillation cycles', 'Exponentially decaying envelope visible', 'First zero-crossing at x ≈ 0.4909 (π/6.4)', 'Peak amplitudes decreasing by 85% over 0 ≤ x ≤ 8π', 'Smooth oscillation without abrupt changes']",Symbolic Mathematical,Mathematical Function,88
+Graph \( y = 0.8x⁵ - 2.1x³ + 4.7x \) with end behavior analysis.,"S-shaped quintic curve crossing origin.
+As \( x → ∞ \), \( y → ∞ \); as \( x → -∞ \), \( y → -∞ \).
+Three inflection points visible.","['Positive end behavior: x→∞ ⇒ y→∞', 'Negative end behavior: x→-∞ ⇒ y→-∞', 'Curve passing through origin (0,0)', 'Three distinct inflection points', 'Characteristic S-shape with multiple turning points']",Symbolic Mathematical,Mathematical Function,89
+"Plot the piecewise function:
+\[
+y = 
+\begin{cases} 
+-|x + 1.5| + 3 & \text{if } x < 2 \
+0.4(x - 2)^2 - 1 & \text{if } x \geq 2 
+\end{cases}
+\]","Inverted V-shape (left) transitioning to upward parabola (right).
+Discontinuity jump of 0.5 units at \( x = 2 \).
+Vertex at \( (2, -1) \) for parabolic section.","['Sharp angle at (-1.5, 3) for absolute value section', 'Discontinuous jump from y=-0.5 to y=-1 at x=2', 'Upward-opening parabolic right section', 'Vertex of parabola at (2, -1)', 'Clear transition between function segments']",Symbolic Mathematical,Mathematical Function,90
+Plot \( y = 3.2\ln(x + 1.7) - 4 \) for \( x > -1.7 \).,"Vertical asymptote at \( x = -1.7 \).
+Curve increasing with decreasing slope, shifted down 4 units.
+Passes through \( (0, 3.2\ln(1.7) - 4) \).","['Vertical asymptote clearly shown at x = -1.7', 'Characteristic logarithmic curve shape: increasing with decreasing slope', 'Entire graph shifted downward by 4 units', 'Proper domain restriction (x > -1.7)', 'Accurate passage through (0, 3.2ln(1.7)-4)', 'Approach to asymptote as x → -1.7⁺']",Symbolic Mathematical,Mathematical Function,91
+Graph \( y = -2.5\sqrt{3x - 6} + 1 \).,"Starts at \( x = 2 \), \( y = 1 \).
+Opens downward with vertical stretch of 2.5.
+Domain restricted to \( x \geq 2 \).","['Graph originates from (2, 1)', 'Downward orientation due to negative coefficient', 'Vertical stretch factor of 2.5 evident in curvature', 'Domain clearly restricted to x ≥ 2', 'Characteristic square root curve shape', 'Proper translation upward by 1 unit']",Symbolic Mathematical,Mathematical Function,92
+Visualize \( y = \frac{|1.8x - 3.6|}{2} \).,"V-shape with vertex at \( x = 2 \).
+Slopes of \( \pm 0.9 \).
+Y-intercept at \( (0, 1.8) \).","['Sharp V-shape with vertex at (2, 0)', 'Correct slopes of ±0.9 on both arms', 'Y-intercept accurately shown at (0, 1.8)', 'Upward opening orientation', 'Linear behavior on both sides of vertex', 'Symmetry about vertical line x=2']",Symbolic Mathematical,Mathematical Function,93
+Plot \( y = -0.8x^3 + 2.4x^2 - 1.5x + 4 \).,"Cubic curve with inflection point.
+Ends: \( x \to \infty \), \( y \to -\infty \); \( x \to -\infty \), \( y \to \infty \).
+Local extrema.","['Correct end behavior: falls to right, rises to left', 'Visible inflection point in curvature', 'Presence of local maximum and minimum', 'Appropriate number of x-intercepts (if any)', 'Characteristic S-shape modified by coefficients', 'Smooth continuous curve without breaks']",Symbolic Mathematical,Mathematical Function,94
+Graph \( y = -3.2x^2 + 4.7x - 1.9 \).,"Downward-opening parabola.
+Vertex at \( x \approx 0.734 \).
+Y-intercept at \( (0, -1.9) \).","['Clear downward opening parabola', 'Vertex positioned near (0.734, calculated y-value)', 'Y-intercept correctly shown at (0, -1.9)', 'Axis of symmetry about x ≈ 0.734', 'Smooth U-shaped curve', 'Proper width determined by coefficient -3.2']",Symbolic Mathematical,Mathematical Function,95
+"Plot \( y = \frac{6.4x + 2.3}{x - 2.1} \), indicating asymptotes.","Vertical asymptote at \( x = 2.1 \), horizontal at \( y = 6.4 \).
+X-intercept \( x \approx -0.359 \), y-intercept \( y \approx -1.095 \).
+Hyperbolic shape.","['Vertical asymptote clearly marked at x=2.1', 'Horizontal asymptote visibly approaching y=6.4', 'X-intercept plotted at x≈-0.359 (±0.05 tolerance)', 'Y-intercept plotted at y≈-1.095 (±0.05 tolerance)', 'Hyperbolic branches in correct quadrants relative to asymptotes', 'No curve crossing at asymptote locations']",Symbolic Mathematical,Mathematical Function,96
+Graph \( y = 2.3\tan(0.7x - \frac{\pi}{3}) \).,"Vertical asymptotes at \( x = \frac{\pi/3 + (k + 0.5)\pi}{0.7} \).
+Period \( \frac{\pi}{0.7} \approx 4.49 \).
+Increasing between asymptotes.","['Vertical asymptotes spaced at π/0.7 ≈4.49 intervals', 'Phase shift correctly showing first asymptote at x=(π/3 + 0.5π)/0.7 ≈3.98', 'Periodicity maintained through multiple cycles', 'Characteristic increasing pattern between asymptotes', 'Amplitude scaling by 2.3 factor maintained']",Symbolic Mathematical,Mathematical Function,97
+Visualize \( y = 4.3e^{-0.25x} \cos(3.2x) \) for \( x \geq 0 \).,"Oscillating cosine with decaying amplitude.
+Initial amplitude \( 4.3 \).
+5.1 cycles over \( x = 0 \) to \( 10\pi \).","['Exponential decay envelope (±4.3e^{-0.25x}) clearly visible', 'Initial amplitude of 4.3 at x=0', 'Approximately 5.1 cycles between x=0 and x=10π (≈31.4)', 'Peak amplitudes decreasing exponentially', 'No phase discontinuities in oscillation']",Symbolic Mathematical,Mathematical Function,98
+Plot \( y = 1.5x^5 - 0.9x^3 + 2.2x \).,"Quintic function with three real roots.
+Ends: \( x \to \infty \), \( y \to \infty \); \( x \to -\infty \), \( y \to -\infty \).
+Multiple turning points.","['End behavior: rising to +∞ (right), falling to -∞ (left)', 'Three distinct real roots visible', 'At least three turning points present', 'Odd symmetry characteristics maintained', 'No discontinuities or unexpected oscillations']",Symbolic Mathematical,Mathematical Function,99
+Graph the implicit equation \( 1.8x^2 + 2.5y^2 = 10 \).,"Ellipse centered at origin.
+Semi-axes \( \sqrt{10/1.8} \approx 2.36 \) (x) and \( \sqrt{4} = 2 \) (y).
+Symmetric about both axes.","['Ellipse centered at coordinate origin (0,0)', 'Major axis length 2√(10/1.8)≈2.36 along x-axis', 'Minor axis length 2√(4)=2 along y-axis', 'Perfect symmetry in all quadrants', 'Aspect ratio maintained (no circular distortion)']",Symbolic Mathematical,Mathematical Function,100
