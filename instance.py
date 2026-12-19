@@ -4,6 +4,10 @@ category_subcategory_list = [
     {"category": "commonsense", "subcategory": "social_cultural_knowledge_object"},
     {"category": "commonsense", "subcategory": "temporal_understanding"},
     {"category": "commonsense", "subcategory": "social_cultural_knowledge_scene"},
+    {"category": "commonsense", "subcategory": "affordance"},
+    {"category": "commonsense", "subcategory": "attribute"},
+    {"category": "commonsense", "subcategory": "color"},
+    {"category": "commonsense", "subcategory": "emotion_intention_commonsense"},
 
     {"category": "compositional", "subcategory": "creative_compositional"},
     {"category": "compositional", "subcategory": "inferential_spatial"},

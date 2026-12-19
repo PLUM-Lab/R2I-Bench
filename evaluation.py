@@ -63,7 +63,7 @@ for entry in category_subcategory_list:
             
             final_prompt = PROMPT\
                 .replace("[PROMPT]", item_prompt)\
-                .replace("[QUESTION_LIST]", q_list_str)
+                .replace("[QUESTION LIST]", q_list_str)
             
             evaluation = get_llm_response(final_prompt, image_path)
             print(f"Evaluation result:\n{evaluation}")
